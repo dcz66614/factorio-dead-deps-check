@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\title{Integrations That Cannot Activate:\\Dead Optional and Incompatibility Dependencies in Factorio 2.1 Mods}
+\author{P176 silent-contract study}
+\date{27 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We measure Factorio mods whose latest release targets game version
+2.1 and declares an optional, hidden-optional, or incompatibility
+dependency that is dead in a frozen mod-portal snapshot: the target
+is absent from 26{,}588 portal names plus builtins, or present with
+no 2.1-compatible release satisfying the constraint. In a
+hash-ordered main sample of 240 eligible declarants, the
+conservative corrected optional/hidden-only figure is 50/240
+(20.8\%). The corrected all-prefix figure is 89/240 (37.1\%)
+after adding \texttt{recycler} as a sixth builtin and resolving
+unique case-insensitive absent names; the frozen protocol figure
+is 92/240 (38.3\%, Wilson 95\% 32.41\%--44.62\% model-based
+reordering uncertainty, frozen frame). Pilot optional-only
+corrected 7/36, all-prefix corrected 13/36, frozen 14/36. The estimand is
+eligible 2.1 declarants in the frozen snapshot only.
+\end{abstract}
+\section{Mechanism}
+Factorio dependency strings carry prefixes: \texttt{?} optional,
+\texttt{(?)} hidden optional, \texttt{!} incompatibility,
+\texttt{$\sim$} load-order-free, and none for a hard requirement;
+incompatibility ignores version \cite{modstructure}. Only the
+portal \texttt{/full} endpoint exposes dependencies in
+\texttt{info\_json} \cite{portalapi}. An optional integration
+whose target has no 2.1-compatible portal release cannot activate
+against a portal install in 2.1, and the portal gives the author
+no signal. Dead here means exactly that portal-install statement:
+against a locally installed old zip an incompatibility entry
+still fires, and an optional entry whose version constraint the
+installed copy fails disables the declarant \cite{modstructure}.
+Local installs are outside the estimand.
+\section{Method}
+Protocol v2 (SHA-256 ba5b77b1\ldots) was frozen before any
+classification; a v1 access amendment (2.0/plain endpoint, zero
+eligible, no outcome seen) is disclosed in the protocol. The
+frozen list snapshot holds 26{,}588 names (SHA-256 552d0fb0\ldots);
+8{,}483 candidates have latest \texttt{factorio\_version} 2.1.
+Hash-order walk by SHA-256 of ``p176:'' plus name fetched 609
+candidates to collect 276 eligible declarants; pilot is the first
+36, main the next 240, no pooling. Controls 12/12 synthetic
+classifier cases; replay 6/6 refetched units identical.
+\section{Results}
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrr}
+Sample & F & N & U & Optional-only F \\
+Pilot frozen & 14/36 & 22 & 0 & 8/36 \\
+Main frozen & 92/240 & 148 & 0 & 53/240 \\
+Main corrected & 89/240 & 151 & 0 & 50/240 \\
+\end{tabular}
+\caption{Frozen and corrected counts. Corrected adds recycler as
+sixth builtin and resolves unique case-insensitive absent names.}
+\end{table}
+Main frozen entries: 1{,}353 supported, 271 dead (29 absent, 242
+dead-version), 211 distinct dead targets. Incompatibility-only
+units are 39/240 (38 present-but-old target, 1 absent) and are
+often predecessor-guard migration semantics rather than rot,
+which is why the optional/hidden-only 50/240 (20.8\%) corrected
+figure is the conservative headline, ahead of 89/240 corrected
+all-prefix and 92/240 frozen. Main spans 199 owners, corrected
+F 73 owners; excluding the largest owner (12 F units) gives
+corrected 77/228, so rates are unit rates, not owner rates.
+\section{Taxonomy and limitations}
+The \texttt{+} recommended prefix \cite{modstructure217} was
+not in the frozen protocol and is outside the estimand;
+\texttt{+}-only declarants were not eligible and their count is
+unknown from stored units. \texttt{recycler} split from
+\texttt{quality} in 2.1.7
+\cite{recycler} and was missing from the frozen builtin set (8
+main absent entries; two carry version constraints, builtin
+version assumed to track game version). Case-variant absent
+names tarantulator, Krastorio2, and Krastorio2-spaced-out have
+2.1 releases; mega does not. Whether the game resolves names
+case-insensitively is unverified, so correction is sensitivity,
+not headline. Deprecated targets still count present (31 main
+entries). Single-day snapshot; eligible declarants only; no
+claim about all mods or ecosystem prevalence. The supplied
+\texttt{factorio-dead-deps-check} CLI reproduces frozen
+(\texttt{--frozen-builtins}) and corrected
+(\texttt{--case-insensitive}) counts from a snapshot file and
+fails closed on unknown target releases.
+\begin{thebibliography}{9}
+\bibitem{modstructure} Factorio Wiki, Tutorial:Mod structure,
+https://wiki.factorio.com/index.php?title=Tutorial\%3AMod\_structure\&direction=next\&oldid=193975, read 2026-12-27.
+\bibitem{portalapi} Factorio Wiki, Mod portal API,
+https://wiki.factorio.com/index.php?title=Mod\_portal\_API\&direction=next\&oldid=195197, read 2026-12-27.
+\bibitem{modstructure217} Factorio lua-api 2.1.7, Mod
+Structure, https://lua-api.factorio.com/2.1.7/auxiliary/mod-structure.html,
+read 2026-12-27.
+\bibitem{recycler} Factorio Wiki, Recycler,
+https://wiki.factorio.com/index.php?title=Recycler\&oldid=221329, read 2026-12-27.
+\end{thebibliography}
+\end{document}

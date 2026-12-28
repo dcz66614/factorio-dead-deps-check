@@ -1,0 +1,208 @@
+{
+ "study": "P176 Factorio dead optional/incompatibility dependencies",
+ "date": "2026-12-27",
+ "mechanism": "Factorio 2.1 declarant with >=1 optional ? / hidden-optional (?) / incompatibility ! entry dead in frozen portal snapshot: target absent from portal names+builtins, or present with no 2.1-compatible release satisfying constraint (incompatibility ignores version)",
+ "estimand": "eligible 2.1 declarants in frozen snapshot only; not all mods, not ecosystem prevalence; off-portal / locally patched 2.1 zip installs outside estimand",
+ "snapshot": {
+  "list_results": 26588,
+  "distinct_names": 26588,
+  "frozen_universe": 26589,
+  "candidates_fv21": 8483,
+  "walked": 609,
+  "eligible_collected": 276,
+  "protocol_sha256": "ba5b77b195828cdf08a00c098c0522cbdd2613ca43b122a5b63fd3e868e1c17a",
+  "list_snapshot_sha256": "552d0fb0370a14bedb2b39432505db7091c26cd3a6b5153c1a0a52ed9e56275d",
+  "eligible_sha256": "f840c4732a95d569d0d6a7267ffdcac26701190be39874951916fb74d23c0a32",
+  "target_cache_sha256": "866333854726bdcfbc89896024a727256acc9a69acfe55b651acda2439fd7a32",
+  "pilot_units_sha256": "a4113e120152325397e86affce47c54d05edcf4aff0be0297b9b4c276a64c6a1",
+  "main_units_sha256": "d32515f959c25184b75a56536e082723de6c71df23031c7fabdf217226c9ba72",
+  "frozen_universe_explain": "26588 portal names + 5 frozen builtins, of which base/quality/space-age/elevated-rails are also portal names, so only core is new: 26588+1=26589",
+  "proven_universe": 26590,
+  "proven_universe_explain": "frozen universe + recycler (not a portal name) = 26590"
+ },
+ "pilot_frozen": {
+  "n": 36,
+  "F": 14,
+  "N": 22,
+  "U": 0,
+  "conclusive": 36,
+  "bounds": [
+   "14/36",
+   "14/36"
+  ],
+  "entries": 142,
+  "dead_entries": 24,
+  "absent_entries": 2,
+  "dead_version_entries": 22,
+  "optional_F": 8,
+  "absent_any_F": 2,
+  "version_F": 12,
+  "incompatibility_only_F": 6
+ },
+ "main_frozen": {
+  "n": 240,
+  "F": 92,
+  "N": 148,
+  "U": 0,
+  "conclusive": 240,
+  "bounds": [
+   "92/240",
+   "92/240"
+  ],
+  "pct": 38.3,
+  "wilson95_pct": [
+   32.41,
+   44.62
+  ],
+  "entries": 1353,
+  "dead_entries": 271,
+  "absent_entries": 29,
+  "dead_version_entries": 242,
+  "optional_F": 53,
+  "optional_pct": 22.1,
+  "absent_any_F": 16,
+  "version_F": 88,
+  "incompatibility_only_F": 39,
+  "distinct_dead_targets": 211,
+  "F_owner_distinct": 76,
+  "deprecated_target_entries": 31
+ },
+ "corrected": {
+  "note": "recycler (proven) + unique case-insensitive absent resolution (UNVERIFIED: game case-sensitivity unknown). Sensitivity only; proven headline is recycler-only 51/240 optional, 90/240 all-prefix. Frozen protocol 53/240 optional, 92/240 all-prefix.",
+  "pilot": {
+   "F": 13,
+   "N": 23,
+   "U": 0,
+   "optional_F": 7,
+   "absent_any_F": 1,
+   "dead_entries": 23,
+   "absent_entries": 1,
+   "dead_version_entries": 22
+  },
+  "main": {
+   "F": 89,
+   "N": 151,
+   "U": 0,
+   "pct": 37.1,
+   "wilson95_pct": [
+    31.22,
+    43.35
+   ],
+   "optional_F": 50,
+   "optional_pct": 20.8,
+   "absent_any_F": 9,
+   "dead_entries": 261,
+   "absent_entries": 18,
+   "dead_version_entries": 243,
+   "optional_wilson95_pct": [
+    16.17,
+    26.41
+   ]
+  },
+  "main_recycler_only_F": 90,
+  "main_case_only_F": 91
+ },
+ "controls": "12/12",
+ "replay": "6/6",
+ "GO": true,
+ "routes": "deterministic scripts only; no opencode (never called), no Codex/Gemini/GitHub in pilot/main/establishment build",
+ "wilson_note": "Wilson 95% is model-based reordering uncertainty over the frozen frame, not ecosystem prevalence",
+ "sensitivities": {
+  "incompatibility_only_main": 39,
+  "incompatibility_only_present_old_main": 38,
+  "incompatibility_only_absent_main": 1,
+  "main_distinct_owners": 199,
+  "main_F_owners_corrected": 73,
+  "excl_largest_owner_corrected": "77/228",
+  "excl_largest_owner_frozen": "80/228",
+  "entry_mix_main": {
+   "?": 673,
+   "(?)": 503,
+   "!": 177
+  },
+  "dead_by_prefix_corrected": {
+   "?": 82,
+   "(?)": 97,
+   "!": 82
+  },
+  "deprecated_target_entries_main": 31,
+  "recommended_prefix": "`+` recommended dependency exists in Factorio 2.1.7 mod-structure docs; outside frozen mechanism/estimand, +-only declarants were not eligible and their count is unknown from stored units (non-supported entries were not stored)",
+  "main_F_owners_proven": 74,
+  "main_optional_F_owners_proven": 49,
+  "main_optional_F_owners_corrected": 48,
+  "main_optional_F_owners_frozen": 51,
+  "excl_largest_owner_proven": "78/228",
+  "excl_largest_owner_proven_optional": "51/228",
+  "excl_largest_owner_corrected_optional": "50/228",
+  "excl_largest_owner_frozen_optional": "53/228",
+  "largest_owner": {
+   "owner": "enragedbaldrick",
+   "main_units": 12,
+   "F": 12,
+   "optional_F": 0,
+   "incompatibility_only_F": 12,
+   "note": "all 12 are -21 predecessor-guard forks; none is optional/hidden F, so excluding this owner leaves proven optional 51/228 unchanged in numerator"
+  },
+  "dead_version_strata": {
+   "definition": "dead_version entries by maximum target factorio_version among cached target releases (mega supplemented from frozen list latest release 0.0.4/fv1.0, released 2020-09-06, so no 2.1 release); no dead_version entry has a 2.1 target release failing only the version constraint",
+   "pilot_frozen_proven_corrected": {
+    "max_fv_2.0": 16,
+    "max_fv_le_1.1": 6
+   },
+   "main_frozen": {
+    "max_fv_2.0": 120,
+    "max_fv_le_1.1": 122,
+    "units_max_fv_2.0": 77,
+    "units_max_fv_le_1.1": 35
+   },
+   "main_proven": {
+    "max_fv_2.0": 120,
+    "max_fv_le_1.1": 122,
+    "units_max_fv_2.0": 77,
+    "units_max_fv_le_1.1": 35
+   },
+   "main_corrected": {
+    "max_fv_2.0": 120,
+    "max_fv_le_1.1": 123,
+    "units_max_fv_2.0": 77,
+    "units_max_fv_le_1.1": 35
+   }
+  },
+  "migration_context": {
+   "factorio_2.1_stable": "2026-10-23",
+   "snapshot": "2026-12-27",
+   "days_after_stable": 65,
+   "note": "about 9 weeks after 2.1 stable (FFF-449, https://www.factorio.com/blog/post/fff-449, read 2026-12-27); max-fv-2.0 dead targets may be migration lag, max-fv-<=1.1 targets predate the 2.0 generation"
+  }
+ },
+ "headline_order": "proven recycler-corrected optional/hidden 51/240 (21.3%) first; proven all-prefix 90/240; frozen protocol 92/240; case-insensitive sensitivity 50/240 optional / 89/240 all-prefix last (unverified)",
+ "proven_recycler_correction": {
+  "note": "recycler is a documented sixth builtin (split from quality in 2.1.7); this correction is proven, unlike case-insensitive resolution which is unverified sensitivity only",
+  "pilot": {
+   "F": 14,
+   "optional_F": 8,
+   "absent_any_F": 2,
+   "dead_entries": 24,
+   "absent_entries": 2,
+   "dead_version_entries": 22
+  },
+  "main": {
+   "F": 90,
+   "pct": 37.5,
+   "optional_F": 51,
+   "optional_pct": 21.3,
+   "absent_any_F": 10,
+   "dead_entries": 263,
+   "absent_entries": 21,
+   "wilson95_pct": [
+    31.62,
+    43.78
+   ],
+   "optional_wilson95_pct": [
+    16.55,
+    26.86
+   ],
+   "dead_version_entries": 242
+  }
+ }
+}

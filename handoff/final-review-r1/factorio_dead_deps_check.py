@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Check Factorio optional/hidden/incompatibility dependencies against a
+supplied portal snapshot. No network access.
+
+Snapshot JSON: {"universe": [internal names], "releases":
+{target: [[version, factorio_version], ...]},
+"units": [{"name": str, "entries": [raw dependency strings]}]}
+An entry is dead when its target is absent from universe+builtins, or
+present with no factorio_version=="2.1" release satisfying the version
+constraint (incompatibility ignores version, per the Factorio wiki).
+Dead means only: the optional integration cannot activate, or the
+incompatibility guard cannot fire, against a portal install in 2.1.
+A locally installed old zip is outside this check: an incompatibility
+entry still fires against it, and an optional entry whose version
+constraint the installed copy fails disables the declarant (wiki).
+Default builtins include recycler (split from quality in 2.1.7);
+--frozen-builtins reproduces the P176 frozen 5-builtin universe.
+"""
+import argparse, json, math, re, sys
+BUILTINS = {"base", "core", "quality", "space-age", "elevated-rails", "recycler"}
+FROZEN_BUILTINS = BUILTINS - {"recycler"}
+ENTRY = re.compile(r"^\s*(\(\?\)|\?|!|~)?\s*(.+?)\s*(?:(<=|>=|<|>|=)\s*([0-9]+(?:\.[0-9]+)*))?\s*$")
+
+def parse_entry(s):
+    if not isinstance(s, str):
+        return None
+    m = ENTRY.match(s)
+    if not m:
+        return None
+    prefix, name, op, ver = m.groups()
+    if not name or (op and not ver):
+        return None
+    return {"raw": s, "prefix": prefix or "", "target": name, "op": op, "version": ver}
+
+def vsat(ver, op, want):
+    if not op:
+        return True
+    try:
+        a = tuple(int(x) for x in str(ver).split("."))
+        b = tuple(int(x) for x in str(want).split("."))
+    except ValueError:
+        return False
+    n = max(len(a), len(b)); a += (0,) * (n - len(a)); b += (0,) * (n - len(b))
+    return {"<": a < b, "<=": a <= b, "=": a == b, ">=": a >= b, ">": a > b}[op]
+
+def entry_status(e, universe, releases, builtins, case_insensitive=False):
+    t = e["target"]
+    if t in builtins:
+        return "live"
+    key = t
+    if t not in universe:
+        if case_insensitive:
+            matches = [n for n in universe if n.lower() == t.lower()]
+            if len(matches) != 1:
+                return "dead_absent"
+            key = matches[0]
+        else:
+            return "dead_absent"
+    rels = releases.get(key)
+    if rels is None:
+        return "unknown"
+    if not rels or all(len(r) < 2 or r[1] is None for r in rels):
+        return "unknown"
+    for r in rels:
+        if len(r) >= 2 and r[1] == "2.1" and (e["prefix"] == "!" or vsat(r[0], e["op"], e["version"])):
+            return "live"
+    return "dead_version"
+
+def classify(unit, universe, releases, builtins=BUILTINS, case_insensitive=False):
+    entries, unparsed = [], []
+    for s in unit.get("entries") or []:
+        p = parse_entry(s)
+        if p is None:
+            unparsed.append(s); continue
+        if p["prefix"] in ("?", "(?)", "!") and p["target"] != unit.get("name"):
+            entries.append({**p, "status": entry_status(p, universe, releases, builtins, case_insensitive)})
+    dead = [e for e in entries if e["status"].startswith("dead")]
+    cls = "F" if dead else ("U" if unparsed or any(e["status"] == "unknown" for e in entries) else "N")
+    return {"name": unit.get("name"), "class": cls, "entries": entries, "unparsed": unparsed,
+            "optional_F": any(e["status"].startswith("dead") and e["prefix"] in ("?", "(?)") for e in entries),
+            "absent_only_F": any(e["status"] == "dead_absent" for e in entries)}
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--snapshot", required=True, help="supplied snapshot JSON (no network)")
+    ap.add_argument("--mod", help="check one unit by name; default: aggregate all units")
+    ap.add_argument("--frozen-builtins", action="store_true", help="5-builtin frozen P176 universe (no recycler)")
+    ap.add_argument("--case-insensitive", action="store_true", help="resolve absent targets case-insensitively when unique")
+    ap.add_argument("--timeout", type=float, default=20.0, help="explicit timeout seconds (validated; snapshot mode makes no network calls)")
+    a = ap.parse_args(argv)
+    if not math.isfinite(a.timeout) or a.timeout <= 0:
+        ap.error("--timeout must be a finite positive number")
+    try:
+        snap = json.load(open(a.snapshot))
+        universe = set(snap["universe"]); releases = snap["releases"]; units = snap["units"]
+        assert isinstance(releases, dict) and isinstance(units, list)
+    except Exception as e:
+        print(f"error: bad snapshot: {e}", file=sys.stderr); return 2
+    builtins = FROZEN_BUILTINS if a.frozen_builtins else BUILTINS
+    if a.mod:
+        sel = [u for u in units if u.get("name") == a.mod]
+        if len(sel) != 1:
+            print(f"error: mod {a.mod!r} found {len(sel)} times", file=sys.stderr); return 2
+        print(json.dumps(classify(sel[0], universe, releases, builtins, a.case_insensitive), indent=1))
+        return 0
+    out = [classify(u, universe, releases, builtins, a.case_insensitive) for u in units]
+    agg = {"n": len(out), "F": sum(u["class"] == "F" for u in out),
+           "N": sum(u["class"] == "N" for u in out), "U": sum(u["class"] == "U" for u in out),
+           "optional_F": sum(u["optional_F"] for u in out),
+           "absent_only_F": sum(u["absent_only_F"] for u in out),
+           "entries": sum(len(u["entries"]) for u in out),
+           "dead_entries": sum(1 for u in out for e in u["entries"] if e["status"].startswith("dead"))}
+    print(json.dumps(agg, indent=1))
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())

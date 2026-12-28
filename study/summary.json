@@ -1,0 +1,62 @@
+{
+ "mechanism": "Factorio 2.1 optional/hidden/incompatibility dependency dead (absent or no 2.1-compatible release)",
+ "list_results": 26588,
+ "distinct_names": 26588,
+ "universe": 26589,
+ "walked": 609,
+ "eligible_collected": 276,
+ "additional_pool": 240,
+ "pilot": {
+  "n": 36,
+  "F": 14,
+  "N": 22,
+  "U": 0,
+  "conclusive": 36,
+  "bounds": [
+   "14/36",
+   "14/36"
+  ],
+  "absent_only_F": 2,
+  "optional_F": 8,
+  "version_F": 12,
+  "entries": 142,
+  "dead_entries": 24,
+  "absent_entries": 2,
+  "dead_version_entries": 22
+ },
+ "controls": "12/12",
+ "replay": "6/6",
+ "GO": true,
+ "main": {
+  "n": 240,
+  "F": 92,
+  "N": 148,
+  "U": 0,
+  "conclusive": 240,
+  "bounds": [
+   "92/240",
+   "92/240"
+  ],
+  "absent_only_F": 16,
+  "optional_F": 53,
+  "version_F": 88,
+  "entries": 1353,
+  "dead_entries": 271,
+  "absent_entries": 29,
+  "dead_version_entries": 242
+ },
+ "taxonomy_corrected": {
+  "note": "recycler is a 6th 2.1 builtin (split from quality in 2.1.7), missed in frozen universe; case-insensitive absent matches tarantulator/Krastorio2/Krastorio2-spaced-out have 2.1 releases, mega does not",
+  "pilot_F_recycler_and_case_corrected": 13,
+  "pilot_optional_F_corrected": 7,
+  "pilot_absent_only_F_corrected": 1,
+  "main_F_recycler_and_case_corrected": 89,
+  "main_optional_F_corrected": 50,
+  "main_absent_only_F_corrected": 9,
+  "pilot_incompatibility_only_F": 6,
+  "main_incompatibility_only_F": 39
+ },
+ "protocol_sha256": "ba5b77b195828cdf08a00c098c0522cbdd2613ca43b122a5b63fd3e868e1c17a",
+ "list_snapshot_sha256": "552d0fb0370a14bedb2b39432505db7091c26cd3a6b5153c1a0a52ed9e56275d",
+ "routes_used": "deterministic scripts only; no opencode (never called, no retry), no Codex/Gemini/GitHub"
+}

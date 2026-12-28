@@ -1,0 +1,99 @@
+{
+ "study": "P176 Factorio dead optional/incompatibility dependencies",
+ "date": "2026-12-27",
+ "mechanism": "Factorio 2.1 declarant with >=1 optional ? / hidden-optional (?) / incompatibility ! entry dead in frozen portal snapshot: target absent from portal names+builtins, or present with no 2.1-compatible release satisfying constraint (incompatibility ignores version)",
+ "estimand": "eligible 2.1 declarants in frozen snapshot only; not all mods, not ecosystem prevalence; local zip installs outside estimand",
+ "snapshot": {
+  "list_results": 26588,
+  "distinct_names": 26588,
+  "frozen_universe": 26589,
+  "candidates_fv21": 8483,
+  "walked": 609,
+  "eligible_collected": 276,
+  "protocol_sha256": "ba5b77b195828cdf08a00c098c0522cbdd2613ca43b122a5b63fd3e868e1c17a",
+  "list_snapshot_sha256": "552d0fb0370a14bedb2b39432505db7091c26cd3a6b5153c1a0a52ed9e56275d",
+  "eligible_sha256": "f840c4732a95d569d0d6a7267ffdcac26701190be39874951916fb74d23c0a32",
+  "target_cache_sha256": "866333854726bdcfbc89896024a727256acc9a69acfe55b651acda2439fd7a32",
+  "pilot_units_sha256": "a4113e120152325397e86affce47c54d05edcf4aff0be0297b9b4c276a64c6a1",
+  "main_units_sha256": "d32515f959c25184b75a56536e082723de6c71df23031c7fabdf217226c9ba72"
+ },
+ "pilot_frozen": {
+  "n": 36,
+  "F": 14,
+  "N": 22,
+  "U": 0,
+  "conclusive": 36,
+  "bounds": [
+   "14/36",
+   "14/36"
+  ],
+  "entries": 142,
+  "dead_entries": 24,
+  "absent_entries": 2,
+  "dead_version_entries": 22,
+  "optional_F": 8,
+  "absent_only_F": 2,
+  "version_F": 12,
+  "incompatibility_only_F": 6
+ },
+ "main_frozen": {
+  "n": 240,
+  "F": 92,
+  "N": 148,
+  "U": 0,
+  "conclusive": 240,
+  "bounds": [
+   "92/240",
+   "92/240"
+  ],
+  "pct": 38.3,
+  "wilson95_pct": [
+   32.41,
+   44.62
+  ],
+  "entries": 1353,
+  "dead_entries": 271,
+  "absent_entries": 29,
+  "dead_version_entries": 242,
+  "optional_F": 53,
+  "optional_pct": 22.1,
+  "absent_only_F": 16,
+  "version_F": 88,
+  "incompatibility_only_F": 39,
+  "distinct_dead_targets": 211,
+  "F_owner_distinct": 76,
+  "deprecated_target_entries": 31
+ },
+ "corrected": {
+  "note": "recycler added as 6th builtin (split from quality in 2.1.7) + unique case-insensitive absent resolution (tarantulator/Krastorio2/Krastorio2-spaced-out have 2.1 releases; mega latest is 1.0 so stays dead). Game case-sensitivity unverified; corrected is sensitivity, frozen is headline protocol result.",
+  "pilot": {
+   "F": 13,
+   "N": 23,
+   "U": 0,
+   "optional_F": 7,
+   "absent_only_F": 1
+  },
+  "main": {
+   "F": 89,
+   "N": 151,
+   "U": 0,
+   "pct": 37.1,
+   "wilson95_pct": [
+    31.22,
+    43.35
+   ],
+   "optional_F": 50,
+   "optional_pct": 20.8,
+   "absent_only_F": 9,
+   "dead_entries": 260,
+   "absent_entries": 18
+  },
+  "main_recycler_only_F": 90,
+  "main_case_only_F": 91
+ },
+ "controls": "12/12",
+ "replay": "6/6",
+ "GO": true,
+ "routes": "deterministic scripts only; no opencode (never called), no Codex/Gemini/GitHub in pilot/main/establishment build",
+ "wilson_note": "Wilson 95% is model-based reordering uncertainty over the frozen frame, not ecosystem prevalence"
+}

@@ -1,0 +1,1541 @@
+[
+ {
+  "name": "quality-rocket-parts-2",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "(?) planetaris-hyarion",
+    "prefix": "(?)",
+    "target": "planetaris-hyarion",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "pipe-dream",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? recipe-updates >= 1.0.0",
+    "prefix": "?",
+    "target": "recipe-updates",
+    "op": ">=",
+    "version": "1.0.0",
+    "status": "dead_absent"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": true,
+  "optional_F": true,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "gz-diplomacy",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? gz-economy >= 1.1.21",
+    "prefix": "?",
+    "target": "gz-economy",
+    "op": ">=",
+    "version": "1.1.21",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "factorio-prometheus-exporter-21",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "! factorio-prometheus-exporter",
+    "prefix": "!",
+    "target": "factorio-prometheus-exporter",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "extreme-nuclears",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "?crafting-efficiency-2 >= 0.2.3",
+    "prefix": "?",
+    "target": "crafting-efficiency-2",
+    "op": ">=",
+    "version": "0.2.3",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "the-cave",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? quality",
+    "prefix": "?",
+    "target": "quality",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? bobores >= 2.1.2",
+    "prefix": "?",
+    "target": "bobores",
+    "op": ">=",
+    "version": "2.1.2",
+    "status": "live"
+   },
+   {
+    "raw": "? portable-nested-chests",
+    "prefix": "?",
+    "target": "portable-nested-chests",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? bobenemies >= 2.1.0",
+    "prefix": "?",
+    "target": "bobenemies",
+    "op": ">=",
+    "version": "2.1.0",
+    "status": "live"
+   },
+   {
+    "raw": "? Mobile_Factory_Space_Age",
+    "prefix": "?",
+    "target": "Mobile_Factory_Space_Age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Fork_Spiderissmo",
+    "prefix": "?",
+    "target": "Fork_Spiderissmo",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "? behrooz-factorissimo-space-age",
+    "prefix": "?",
+    "target": "behrooz-factorissimo-space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? SupplyDropRefurbished_Continued",
+    "prefix": "?",
+    "target": "SupplyDropRefurbished_Continued",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? ElectricElementFurnace",
+    "prefix": "?",
+    "target": "ElectricElementFurnace",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? bufferminer",
+    "prefix": "?",
+    "target": "bufferminer",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? VanillaFurnaceOutput",
+    "prefix": "?",
+    "target": "VanillaFurnaceOutput",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? VanillaAssemblerOutput",
+    "prefix": "?",
+    "target": "VanillaAssemblerOutput",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? factorio-tracker",
+    "prefix": "?",
+    "target": "factorio-tracker",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? electric-floor",
+    "prefix": "?",
+    "target": "electric-floor",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "(?) more-module-slots",
+    "prefix": "(?)",
+    "target": "more-module-slots",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "(?) configurable-beacons",
+    "prefix": "(?)",
+    "target": "configurable-beacons",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! Arachnids_enemy",
+    "prefix": "!",
+    "target": "Arachnids_enemy",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! ArachnidsFaction",
+    "prefix": "!",
+    "target": "ArachnidsFaction",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! Arachnids",
+    "prefix": "!",
+    "target": "Arachnids",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! immersive_locomotives_fork",
+    "prefix": "!",
+    "target": "immersive_locomotives_fork",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! lamp-post",
+    "prefix": "!",
+    "target": "lamp-post",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! Electric Furnaces",
+    "prefix": "!",
+    "target": "Electric Furnaces",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! FasterStart",
+    "prefix": "!",
+    "target": "FasterStart",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! chemical-rocket",
+    "prefix": "!",
+    "target": "chemical-rocket",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! Superheating",
+    "prefix": "!",
+    "target": "Superheating",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! ArmouredBiters",
+    "prefix": "!",
+    "target": "ArmouredBiters",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! quality-everything",
+    "prefix": "!",
+    "target": "quality-everything",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! zithorian-extra-storage-tanks-port",
+    "prefix": "!",
+    "target": "zithorian-extra-storage-tanks-port",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! Fill4Me",
+    "prefix": "!",
+    "target": "Fill4Me",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! KhalcTeleport",
+    "prefix": "!",
+    "target": "KhalcTeleport",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": true,
+  "version_F": true,
+  "deprecated_targets": [
+   "Fork_Spiderissmo",
+   "immersive_locomotives_fork"
+  ]
+ },
+ {
+  "name": "techs_for_science",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "(?) diplomacy",
+    "prefix": "(?)",
+    "target": "diplomacy",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "factoryfinder-21",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "! factoryfinder",
+    "prefix": "!",
+    "target": "factoryfinder",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "egladil-combinators",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "?space-age >= 2.1.24",
+    "prefix": "?",
+    "target": "space-age",
+    "op": ">=",
+    "version": "2.1.24",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "assault_spidertron_V2",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? space-age >= 2.1",
+    "prefix": "?",
+    "target": "space-age",
+    "op": ">=",
+    "version": "2.1",
+    "status": "live"
+   },
+   {
+    "raw": "? quality >= 2.1",
+    "prefix": "?",
+    "target": "quality",
+    "op": ">=",
+    "version": "2.1",
+    "status": "live"
+   },
+   {
+    "raw": "? Tarantulator",
+    "prefix": "?",
+    "target": "Tarantulator",
+    "op": null,
+    "version": null,
+    "status": "dead_absent"
+   },
+   {
+    "raw": "? SpidertronEnhancements",
+    "prefix": "?",
+    "target": "SpidertronEnhancements",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? bobenemies",
+    "prefix": "?",
+    "target": "bobenemies",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": true,
+  "optional_F": true,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "gift-boxes",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "! space-age",
+    "prefix": "!",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "reinventing-the-wheel",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "! delete-gleba",
+    "prefix": "!",
+    "target": "delete-gleba",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! rubia",
+    "prefix": "!",
+    "target": "rubia",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "ArmouredBiters-2_1-update",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? alien-biomes",
+    "prefix": "?",
+    "target": "alien-biomes",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "factory-glow",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! lightorio",
+    "prefix": "!",
+    "target": "lightorio",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "vulpera-character",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "planet-froodara",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? any-planet-start >= 1.2.6",
+    "prefix": "?",
+    "target": "any-planet-start",
+    "op": ">=",
+    "version": "1.2.6",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "osha_smarter_pasting",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "(?) space-exploration",
+    "prefix": "(?)",
+    "target": "space-exploration",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "(?) aai-containers",
+    "prefix": "(?)",
+    "target": "aai-containers",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "robot_attrition_NO_fork",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? informatron >= 0.5.0",
+    "prefix": "?",
+    "target": "informatron",
+    "op": ">=",
+    "version": "0.5.0",
+    "status": "live"
+   },
+   {
+    "raw": "? space-exploration >= 0.7.60",
+    "prefix": "?",
+    "target": "space-exploration",
+    "op": ">=",
+    "version": "0.7.60",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "specialized-oil-processing-SAFix",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? IndustrialRevolution",
+    "prefix": "?",
+    "target": "IndustrialRevolution",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": true,
+  "version_F": true,
+  "deprecated_targets": [
+   "IndustrialRevolution"
+  ]
+ },
+ {
+  "name": "snouz-big-accumulator",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "minimap-shift-21",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "! minimap-shift",
+    "prefix": "!",
+    "target": "minimap-shift",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! minimap-shift-omnijinx",
+    "prefix": "!",
+    "target": "minimap-shift-omnijinx",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "shm-advanced-belts",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? aai-loaders >= 0.3.0",
+    "prefix": "?",
+    "target": "aai-loaders",
+    "op": ">=",
+    "version": "0.3.0",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "verma-churi",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "(?) elevated-rails",
+    "prefix": "(?)",
+    "target": "elevated-rails",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "(?) space-age",
+    "prefix": "(?)",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "K2-small-lab-icons",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? Krastorio2",
+    "prefix": "?",
+    "target": "Krastorio2",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Krastorio2-spaced-out",
+    "prefix": "?",
+    "target": "Krastorio2-spaced-out",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "WePlayRailgunEquipment",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? space-exploration",
+    "prefix": "?",
+    "target": "space-exploration",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Krastorio2",
+    "prefix": "?",
+    "target": "Krastorio2",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "progressive-locomotives-21",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "! Progressive_Locomotives",
+    "prefix": "!",
+    "target": "Progressive_Locomotives",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "Rocs-Hardcore-Space-Tweaks-Extended",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? Quality-Asteroids-Expanded",
+    "prefix": "?",
+    "target": "Quality-Asteroids-Expanded",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? no-more-asteroid-quality",
+    "prefix": "?",
+    "target": "no-more-asteroid-quality",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "? promethium-decay",
+    "prefix": "?",
+    "target": "promethium-decay",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Railguns-Require-Fluoroketone",
+    "prefix": "?",
+    "target": "Railguns-Require-Fluoroketone",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "(?) Redrawn-Space-Connections",
+    "prefix": "(?)",
+    "target": "Redrawn-Space-Connections",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": true,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "LootingRemnants",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "?AbandonedRuins_updated_fork >= 1.4.18",
+    "prefix": "?",
+    "target": "AbandonedRuins_updated_fork",
+    "op": ">=",
+    "version": "1.4.18",
+    "status": "live"
+   },
+   {
+    "raw": "?FortressRuins >= 1.1.1",
+    "prefix": "?",
+    "target": "FortressRuins",
+    "op": ">=",
+    "version": "1.1.1",
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": true,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "Noxys_Swimming-Updated",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? tiles-absorb-pollution",
+    "prefix": "?",
+    "target": "tiles-absorb-pollution",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   },
+   {
+    "raw": "! Noxys_Swimming",
+    "prefix": "!",
+    "target": "Noxys_Swimming",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": true,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "djkolekson-additions",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age >= 2.1",
+    "prefix": "?",
+    "target": "space-age",
+    "op": ">=",
+    "version": "2.1",
+    "status": "live"
+   },
+   {
+    "raw": "? elevated-rails >= 2.1",
+    "prefix": "?",
+    "target": "elevated-rails",
+    "op": ">=",
+    "version": "2.1",
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "egg-quality-21",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "! EggQuality",
+    "prefix": "!",
+    "target": "EggQuality",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "modpack-bandaid-fixes",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? IndustrialAscension >= 2.1.0",
+    "prefix": "?",
+    "target": "IndustrialAscension",
+    "op": ">=",
+    "version": "2.1.0",
+    "status": "live"
+   },
+   {
+    "raw": "? Krastorio2",
+    "prefix": "?",
+    "target": "Krastorio2",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Krastorio2-spaced-out",
+    "prefix": "?",
+    "target": "Krastorio2-spaced-out",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? PlanetsLib",
+    "prefix": "?",
+    "target": "PlanetsLib",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? planet-muluna",
+    "prefix": "?",
+    "target": "planet-muluna",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? FluidMustFlow",
+    "prefix": "?",
+    "target": "FluidMustFlow",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? loaders-modernized",
+    "prefix": "?",
+    "target": "loaders-modernized",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? loaders-modernized-integrations",
+    "prefix": "?",
+    "target": "loaders-modernized-integrations",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? aai-loaders",
+    "prefix": "?",
+    "target": "aai-loaders",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? belt-balancer-planner",
+    "prefix": "?",
+    "target": "belt-balancer-planner",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? maraxsis",
+    "prefix": "?",
+    "target": "maraxsis",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Moshine",
+    "prefix": "?",
+    "target": "Moshine",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? calcite-alternative-recipe",
+    "prefix": "?",
+    "target": "calcite-alternative-recipe",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? minimalwire",
+    "prefix": "?",
+    "target": "minimalwire",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? skewer_planet_vesta",
+    "prefix": "?",
+    "target": "skewer_planet_vesta",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? show-max-underground-distance",
+    "prefix": "?",
+    "target": "show-max-underground-distance",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? ribbonia",
+    "prefix": "?",
+    "target": "ribbonia",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? plasma_crafter",
+    "prefix": "?",
+    "target": "plasma_crafter",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? molten_plastic",
+    "prefix": "?",
+    "target": "molten_plastic",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? kry-asteroid-belt",
+    "prefix": "?",
+    "target": "kry-asteroid-belt",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Redrawn-Space-Connections",
+    "prefix": "?",
+    "target": "Redrawn-Space-Connections",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Cosmic-Social-Distancing",
+    "prefix": "?",
+    "target": "Cosmic-Social-Distancing",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? secretas",
+    "prefix": "?",
+    "target": "secretas",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Paracelsin",
+    "prefix": "?",
+    "target": "Paracelsin",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? planetaris-hyarion",
+    "prefix": "?",
+    "target": "planetaris-hyarion",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Crystalline-Library",
+    "prefix": "?",
+    "target": "Crystalline-Library",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? long_stack_inserter",
+    "prefix": "?",
+    "target": "long_stack_inserter",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Muria",
+    "prefix": "?",
+    "target": "Muria",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? skewer_shattered_planet",
+    "prefix": "?",
+    "target": "skewer_shattered_planet",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? castra-prime",
+    "prefix": "?",
+    "target": "castra-prime",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? castra-krastorio-compatibility-plus",
+    "prefix": "?",
+    "target": "castra-krastorio-compatibility-plus",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? corrundum",
+    "prefix": "?",
+    "target": "corrundum",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? corrundum-krastorio-compatibility-plus",
+    "prefix": "?",
+    "target": "corrundum-krastorio-compatibility-plus",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? carna",
+    "prefix": "?",
+    "target": "carna",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? cubium",
+    "prefix": "?",
+    "target": "cubium",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? tenebris-prime",
+    "prefix": "?",
+    "target": "tenebris-prime",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? planet-rabbasca",
+    "prefix": "?",
+    "target": "planet-rabbasca",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? panglia_planet",
+    "prefix": "?",
+    "target": "panglia_planet",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? paracelsin-krastorio-compatibility-plus",
+    "prefix": "?",
+    "target": "paracelsin-krastorio-compatibility-plus",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? AsphaltRoadsPatched",
+    "prefix": "?",
+    "target": "AsphaltRoadsPatched",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? Cerys-Moon-of-Fulgora",
+    "prefix": "?",
+    "target": "Cerys-Moon-of-Fulgora",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? corrundum-the-acid-planet",
+    "prefix": "?",
+    "target": "corrundum-the-acid-planet",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? IndustrialAscension",
+    "prefix": "?",
+    "target": "IndustrialAscension",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? lane-balancers",
+    "prefix": "?",
+    "target": "lane-balancers",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? bobinserters",
+    "prefix": "?",
+    "target": "bobinserters",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? underground-heat-pipe-reborn >= 3.2.0",
+    "prefix": "?",
+    "target": "underground-heat-pipe-reborn",
+    "op": ">=",
+    "version": "3.2.0",
+    "status": "live"
+   },
+   {
+    "raw": "? snouz_better_substation",
+    "prefix": "?",
+    "target": "snouz_better_substation",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "depleting-fluids",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "? James-Oil-Processing >= 2.0.0",
+    "prefix": "?",
+    "target": "James-Oil-Processing",
+    "op": ">=",
+    "version": "2.0.0",
+    "status": "live"
+   },
+   {
+    "raw": "? angelsrefining >= 2.0.0",
+    "prefix": "?",
+    "target": "angelsrefining",
+    "op": ">=",
+    "version": "2.0.0",
+    "status": "live"
+   },
+   {
+    "raw": "? angelspetrochem >= 2.0.0",
+    "prefix": "?",
+    "target": "angelspetrochem",
+    "op": ">=",
+    "version": "2.0.0",
+    "status": "live"
+   },
+   {
+    "raw": "? bobores >= 2.0.0",
+    "prefix": "?",
+    "target": "bobores",
+    "op": ">=",
+    "version": "2.0.0",
+    "status": "live"
+   },
+   {
+    "raw": "? factorioplus >= 2.7.7",
+    "prefix": "?",
+    "target": "factorioplus",
+    "op": ">=",
+    "version": "2.7.7",
+    "status": "live"
+   },
+   {
+    "raw": "! Krastorio2",
+    "prefix": "!",
+    "target": "Krastorio2",
+    "op": null,
+    "version": null,
+    "status": "live"
+   },
+   {
+    "raw": "! finite-oil",
+    "prefix": "!",
+    "target": "finite-oil",
+    "op": null,
+    "version": null,
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": true,
+  "deprecated_targets": [
+   "finite-oil"
+  ]
+ },
+ {
+  "name": "CleanBatteryIcon",
+  "class": "F",
+  "entries": [
+   {
+    "raw": "? bobplates >= 0.18.1",
+    "prefix": "?",
+    "target": "bobplates",
+    "op": ">=",
+    "version": "0.18.1",
+    "status": "live"
+   },
+   {
+    "raw": "? Bio_Industries >= 0.18.00",
+    "prefix": "?",
+    "target": "Bio_Industries",
+    "op": ">=",
+    "version": "0.18.00",
+    "status": "dead_version"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": true,
+  "version_F": true,
+  "deprecated_targets": []
+ },
+ {
+  "name": "quality-assembler",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "? space-age",
+    "prefix": "?",
+    "target": "space-age",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ },
+ {
+  "name": "cranes_pyanodon_update",
+  "class": "N",
+  "entries": [
+   {
+    "raw": "! pycranes",
+    "prefix": "!",
+    "target": "pycranes",
+    "op": null,
+    "version": null,
+    "status": "live"
+   }
+  ],
+  "unparsed": [],
+  "absent_only_F": false,
+  "optional_F": false,
+  "version_F": false,
+  "deprecated_targets": []
+ }
+]
